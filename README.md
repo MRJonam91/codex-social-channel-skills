@@ -1,6 +1,6 @@
 # Codex Social Channel Skills
 
-Sette skill in italiano per creare, rivedere e misurare contenuti per canale a partire da materiale verificabile. Per il lancio e le decisioni multicanale usa [Codex Social Playbooks](https://github.com/MRJonam91/codex-social-playbooks).
+Sette skill in italiano per creare, verificare e misurare contenuti per canale. La versione 1.1 include passaggi pratici per account, code, problemi di pubblicazione e decisioni basate su dati nativi. Per il lancio e le decisioni multicanale usa [Codex Social Playbooks](https://github.com/MRJonam91/codex-social-playbooks).
 
 | Skill | Flussi principali |
 | --- | --- |
@@ -16,6 +16,6 @@ Clona il repository e copia la cartella della skill desiderata da `skills/` in `
 
 > Usa $codex-x per rivedere questi post locali. Leggi prima il dossier e la coda, poi consegna varianti con parola cercabile, luogo pertinente e una misura per capire se funzionano.
 
-L'analisi YouTube da CSV usa Python 3.9 o successivo e la libreria standard. Dal repository esegui `python -m unittest discover -s tests -v` per verificare il parser su piccoli campioni.
+Gli strumenti locali usano Python 3.9 o successivo e la libreria standard. L'[analisi YouTube](skills/codex-youtube/references/retention.md) legge una curva da CSV. Il [controllo coda X](skills/codex-x/references/verifica-coda.md) confronta slot, testo, allegati identificati e luogo, con un caso verificato sul campo. Dal repository esegui `python -m unittest discover -s tests -v` per provare entrambi.
 
-[Fonti e adattamenti](FONTI.md) · [Licenza MIT](LICENSE)
+[Scenari di verifica](SCENARI.md) · [Fonti e adattamenti](FONTI.md) · [Licenza MIT](LICENSE)

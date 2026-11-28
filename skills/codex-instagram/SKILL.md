@@ -1,22 +1,25 @@
 ---
 name: codex-instagram
-description: Crea o rivedi profili, Reel, caroselli, Stories, didascalie e interazioni Instagram. Usa anche per un audit di crescita da Insights o per adattare un contenuto al feed.
+description: Prepara, pubblica quando autorizzato o analizza Instagram. Usa per Reel, caroselli, Stories, didascalie, profilo, commenti, coda e problemi di Insights o pubblicazione.
 license: MIT
+metadata:
+  version: "1.1.0"
 ---
 
 # Instagram
 
-Apri il dossier del brand e gli esempi pertinenti. Definisci il compito del contenuto e il pubblico che può incontrarlo senza contesto. Parti da un oggetto, una dimostrazione o un fatto disponibile.
+Apri dossier, ultimi contenuti e profilo attivo. Definisci chi incontra il post senza contesto e quale azione utile può fare.
 
-| Richiesta | Output |
+| Formato | Consegna e controllo |
 | --- | --- |
-| Reel | Primo fotogramma, azione visibile, copione parlato, testo a schermo e scaletta. Cronometra una lettura e verifica cosa si capisce senza audio. |
-| Carosello | Copertina che identifica il soggetto, progressione leggibile e una funzione per pagina. Didascalia con fonte, contesto o passo successivo. |
-| Stories | Sequenza breve con risposta facile da usare e un seguito. Verifica sticker, link e disponibilità prima di inserirli nel piano. |
-| Didascalia o profilo | Una promessa, parole che il pubblico cerca e un passo concreto. Controlla bio, destinazione del link e primi contenuti. |
-| Risposta, commento o DM | Lavora su un messaggio reale. Scrivi testo specifico, preserva dati personali e indica dove è necessaria una risposta umana o moderazione. |
-| Piano, riuso o audit | Raggruppa per formato, tema e obiettivo. Abbina copertura e invii/salvataggi, visite al profilo o follower attribuiti, con denominatore e finestra. |
+| Reel | Prima inquadratura, scena concreta, copione, testo a schermo, scaletta. Controlla un montaggio iniziale senza audio e cronometra la lettura. |
+| Carosello | Copertina specifica, una funzione per pagina, ordine e area sicura. Apri la resa finale e prepara alt text dove disponibile. |
+| Stories | Una sequenza breve con risposta interpretabile e seguito. Verifica nello stesso compositore disponibilità di sticker, link e geotag. |
+| Profilo o didascalia | Tema cercabile, prova reale e passo successivo. Verifica bio, link e primi contenuti. |
+| Commenti e DM | Parti dal messaggio reale. Prepara risposta specifica e, se serve, un passaggio a moderazione. |
 
-Fai un passaggio di revisione per voce e chiarezza. Leggi ad alta voce copione e didascalia. Conserva i dettagli reali e smonta formule ripetute. Per studiare riferimenti pubblici, registra URL e data e annota formato, primo fotogramma, meccanismo e limiti dei dati. Adatta il meccanismo alla tua dimostrazione.
+Per pubblicare o modificare uno slot verifica identità, autorizzazione, capacità del provider per quel formato, diritti su audio e visual, eventuale etichetta commerciale e anteprima. Con accesso di sola lettura prepara testo e file per il compositore nativo. Se manca una licenza essenziale consegna una versione con audio proprio o documentato. Dopo il salvataggio riapri coda o pubblicazione e controlla ordine, prima pagina, media, didascalia e visibilità. Se usi la [pubblicazione via API Meta](https://developers.facebook.com/documentation/instagram-platform/content-publishing), conserva l'ID del container e verifica lo stato. Un container in elaborazione va seguito secondo la documentazione. In caso di scadenza o risposta ambigua controlla prima se esiste già un post.
 
-Per la disponibilità delle metriche e delle funzioni consulta l'[assistenza Instagram](https://help.instagram.com/) e gli Insights accessibili per il profilo.
+Per la crescita confronta per formato, età, fonte e pubblico. Distingui visualizzazioni e account raggiunti. Con copertura comparabile cerca proporzione di invii o salvataggi e visite al profilo quando esposte. Se il Reel trattiene ma viene poco condiviso, prova un esempio che una persona manderebbe a qualcuno. Se ottieni visite ma pochi follow verificabili, controlla coerenza fra post, bio e contenuti in evidenza. Registra l'esito per la prossima prova.
+
+Fonti [Assistenza Instagram](https://help.instagram.com/) · [Pubblicazione Meta](https://developers.facebook.com/documentation/instagram-platform/content-publishing)

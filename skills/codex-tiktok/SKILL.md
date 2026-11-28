@@ -1,12 +1,16 @@
 ---
 name: codex-tiktok
-description: Pianifica o rivedi TikTok, clip verticali, ricerche di tendenza e misure di crescita. Usa per idee da girare, montaggio manuale o AutoCut, caption, commenti e test.
+description: Pianifica, verifica o misura TikTok. Usa per clip verticali, tendenze, ricerca, AutoCut, caption, crescita, audio e stati di pubblicazione.
 license: MIT
+metadata:
+  version: "1.1.0"
 ---
 
 # TikTok
 
-1. Parti da un gesto, una domanda reale o un cambiamento visibile. Specifica cosa si vede al primo fotogramma, tre o quattro riprese sufficienti, dove tagliare e cosa lo spettatore ottiene. Scrivi un copione che si possa dire e sottotitoli da leggere senza audio.
-2. Per cercare temi e tag usa ricerche native e [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/). Registra territorio, data, query e risultati osservati. Riscrivi l'idea intorno al materiale del cliente. Controlla le condizioni dell'audio per il tipo di profilo e di uso.
-3. Metti tema e parole specifiche nel testo parlato o visivo e nella didascalia quando aiutano. Se il brief include AutoCut, indica ordine delle clip, punti da lasciare più a lungo e passaggi da controllare dopo il montaggio.
-4. Confronta video simili a pari età in TikTok Studio, usando i campi disponibili per durata media, completamento, fonti del traffico, visite e nuovi follower. Usa un solo cambiamento per volta. Le domande ricorrenti possono diventare il seguito.
+1. Definisci un gesto, una domanda o una trasformazione che si vede. Prepara primo fotogramma, tre o quattro riprese, copione, sottotitoli e didascalia. Per AutoCut indica ordine, punto di taglio e cosa controllare dopo il montaggio. Prima di condividere verifica resa a pieno schermo e leggibilità senza audio.
+2. Per idee e tag cerca query del pubblico, [Creator Search Insights](https://support.tiktok.com/en/using-tiktok/creating-videos/creator-search-insights) quando disponibile e [Creative Center](https://ads.tiktok.com/business/creativecenter/). Annota territorio, finestra ed esempi. Adatta alla prova originale del progetto. Controlla diritti dell'audio, tipo di account e impostazioni della collaborazione prima di programmare.
+3. Interpreta lo stato del progetto. Se la pubblicazione è sospesa, prepara riprese e bozze. Per un'azione autorizzata verifica profilo, capacità del provider, disclosure e privacy. Nell'[API di pubblicazione](https://developers.tiktok.com/docs/en/content-posting-api-reference-get-video-status) consegna in inbox, elaborazione e pubblicazione sono stati distinti. Conserva `publish_id` e verifica esito, visibilità e post finale. Un client senza audit può limitare la visibilità. Se il video è già presente con visibilità diversa, controlla la configurazione prima di qualsiasi upload nuovo.
+4. Per crescita, confronta clip simili a pari età, durata e sorgente in TikTok Studio. Per abbandono iniziale verifica il gesto o la domanda che si vede. Se durata e completamento sono buoni ma arrivano poche visite al profilo, prova una serie riconoscibile o un collegamento a un seguito pertinente. Annota la domanda ricorrente, la modifica, il risultato e un solo prossimo test.
+
+Fonti [Creator Search Insights](https://support.tiktok.com/en/using-tiktok/creating-videos/creator-search-insights) · [Creative Center](https://ads.tiktok.com/business/creativecenter/) · [Stato di pubblicazione](https://developers.tiktok.com/docs/en/content-posting-api-reference-get-video-status)

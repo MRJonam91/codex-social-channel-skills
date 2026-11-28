@@ -1,15 +1,17 @@
 ---
 name: codex-linkedin
-description: Prepara o rivedi post, documenti, profili, piani editoriali e risposte LinkedIn. Usa per profilo personale o pagina quando il contenuto deve portare conversazioni professionali misurabili.
+description: Scrivi, programma quando autorizzato o analizza post e documenti LinkedIn. Usa per profili, Pagine, commenti, inbox, coda e diagnosi della crescita professionale.
 license: MIT
+metadata:
+  version: "1.1.0"
 ---
 
 # LinkedIn
 
-Stabilisci se parla una persona o una pagina e quale relazione ha con il tema. Leggi dossier, offerte, esempi e conversazioni pertinenti. Chiedi i fatti mancanti solo se cambiano il pezzo.
+1. Identifica chi firma, persona o Pagina, e quale prova può usare. Leggi dossier, esempi e conversazioni. Una decisione, un esito o un problema preciso deve reggere l'apertura. In un documento usa le pagine per mostrare passaggi, evidenza e conclusione.
+2. Scrivi due aperture quando la scelta cambia la funzione del post. Una può mostrare un risultato verificato e l'altra il problema affrontato. Rivedi citazioni, dati o affermazioni in prima persona con l'autore effettivo. Se un dato resta non confermato, prepara una variante con il fatto documentato.
+3. Per profilo o Pagina allinea intestazione, promessa, prove in evidenza e azione utile. Per commenti e inbox usa il punto specifico della conversazione. Conserva i dati personali e prepara il seguito per chi ha mostrato un bisogno reale.
+4. Prima di agire verifica autore connesso e capacità. Nell'[API dei post](https://learn.microsoft.com/en-us/linkedin/marketing/community-management/shares/posts-api) gli autori persona e organizzazione hanno identificatori e permessi distinti. Se puoi operare solo sulla Pagina, prepara il testo per la persona interessata. Dopo la scrittura conserva ID e verifica autore, documento, link, stato, visibilità e slot. Se l'anteprima del documento è errata, controlla tipo di post e asset prima del riuso. In caso di esito incerto cerca il contenuto prima di ripetere l'azione.
+5. In crescita, confronta solo dati dello stesso perimetro. Impression, visite profilo, conversazioni e richieste svolgono ruoli diversi. Se le persone leggono e chiedono sempre lo stesso chiarimento, prepara una dimostrazione o un seguito incentrato sulla domanda. Se i dati sono scarsi, confronta post omogenei a pari età e registra anche i conteggi.
 
-1. Da un fatto, caso o dimostrazione prepara aperture con funzioni diverse. Scegli quella che chiarisce presto decisione, risultato o problema e sostiene la promessa con dettagli verificabili. Se è un documento, usa le pagine per spiegare passaggi e decisioni.
-2. Controlla le prove. Riserva prima persona, risultati e opinioni all'autore reale. Rivedi ogni frase che potrebbe valere per qualunque brand. Un post su un prodotto può spiegare una scelta concreta, mostrare l'effetto e collegare il progetto quando aiuta il lettore.
-3. Per profilo o pagina confronta intestazione, descrizione, elementi in evidenza e ultimi post. Allinea promessa, dimostrazione del lavoro e azione utile.
-4. Per commenti, repliche e inbox, cita il punto specifico da cui parti e aggiungi un dato, un esempio o una domanda. Gestisci domande, contatti pertinenti e richieste di moderazione secondo il contesto. Registra invii solo con prova e autorizzazione.
-5. Per crescita, usa un piano sostenibile e confronta post omogenei. Riporta visualizzazioni, visite, nuovi follower e conversazioni pertinenti solo se disponibili. Verifica metriche e campi nell'[assistenza LinkedIn](https://www.linkedin.com/help/linkedin).
+Fonti [Assistenza LinkedIn](https://www.linkedin.com/help/linkedin) · [Post e ruoli](https://learn.microsoft.com/en-us/linkedin/marketing/community-management/shares/posts-api)
